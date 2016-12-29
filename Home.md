@@ -16,5 +16,5 @@
 * ng-include
 * Dependency Injection
 * Internationalisation
-* Unnit Testing Using Karma
+* Unit Testing Using Karma
 * End to end testing using Protactor
