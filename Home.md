@@ -1,4 +1,9 @@
 # Syllabus
+### Topics
+* watch, watchGroup, watchCollection
+* broadcast emit on
+* $scope.$apply(),
+
 * AngularJS - Introduction, Architecture, Advantages
 * AngularJS - Hello World - First Application
 * AngularJS Controller 
@@ -18,6 +23,7 @@
 * Internationalisation
 * Unit Testing Using Karma
 * End to end testing using Protactor
+
 
 ## ControllerAs Syntax
 ```
