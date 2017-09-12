@@ -101,3 +101,25 @@ only works with ui-sref not with url route
     }
  })
 ```
+
+## State Service
+#### Properties
+* current
+1. params
+2. data
+3. etc
+
+* params
+
+#### Methods
+* reload
+* is
+* get
+* go - with params and reload states
+
+#### Events
+* $stateChangeStart
+* $stateChangeSuccess
+* $stateChangeError
+* $stateNotFound
+
