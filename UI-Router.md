@@ -123,3 +123,106 @@ only works with ui-sref not with url route
 * $stateChangeError
 * $stateNotFound
 
+## Working with multiple views
+* Every state has views property, even if there is not empty views property are there, this views section belongs from particular ui-view
+```
+.state('stateName', {
+  url: '',
+  templateUrl: '',
+  controller: ''
+})
+
+.state('stateName', {
+  url: '',
+  views: {
+    '': {
+      templateUrl: '',
+      controller: ''
+    }
+  }
+})
+```
+
+* Every view in views section has its own template and controller and associated with single ui-view
+* A state can have multiple views
+```
+.state('stateName', {
+  url: '/someurl',
+  views: {
+    'emp-header': {
+      template: '',
+      controller: ''
+    },
+    'emp-list': {
+      template: '',
+      controller: ''
+    }
+  }
+})
+```
+
+* Multiple state can reuse  ui-view 
+```
+.state('stateName1', {
+  url: '/someurl',
+  views: {
+    'emp-header': {
+      template: '',
+      controller: ''
+    },
+    'emp-list': {
+      template: '',
+      controller: ''
+    }
+  }
+})
+
+.state('stateName2', {
+  url: '/someurl',
+  views: {
+    'emp-header': {
+      template: '',
+      controller: ''
+    },
+    'emp-details': {
+      template: '',
+      controller: ''
+    }
+  }
+})
+```
+
+## Nested Views
+* State name should be unique
+```
+.state('employee', {
+})
+.state('employee.list', {
+})
+--or--
+.state('employee', {
+})
+.state('list', {
+  parent: 'employees',
+  ...
+})
+```
+
+* Absolute View naming: viewname@statename
+```
+.state('employee', {
+  views: {
+    '': { //no view name in relative naming
+      templateUrl: ''
+    }
+  }
+})
+
+.staate('employee', {
+  views: {
+    '@': { //no view name in absolute naming
+      templateUrl: ''
+    }
+  }
+})
+```
