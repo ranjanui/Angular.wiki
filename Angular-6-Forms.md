@@ -21,3 +21,12 @@ onSubmit(form: NgForm) {
 } 
 ```
 
+```
+<form #f="ngForm" (ngSubmit)="onSubmit(f)"
+
+@ViewChild(f) SignUpForm: NgForm;
+
+onSubmit() {
+  console.log(this.SignUpForm); //we get angular properties
+} 
+```
