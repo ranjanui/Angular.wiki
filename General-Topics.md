@@ -48,6 +48,41 @@ All package names were assigned version 2, but router package by mistaken was gi
 * Zone Speed improvement
 * New Router lifecycle event
 
+### Angular 6
+* Angular Elements
+* Service Worker Support
+* <template> removed, <ng-template> added
+* i18n
+* ivy rendering engine
+* ngModelChange
+* ElementRef<T>
+* Bazel Compiler
+* Used Rxjs6 internally
+
+### Angular 7
+* CLI Prompts - 7.0.2
+* Performance
+* Virtual Scrolling
+* DRAG & DROP using CDK Handle
+* Bundle budget - 2mb warning & 5mb error
+* angular element updates
+* Do-Bootstrap
+* Better Error Handing
+* 
+
+### Angular 8 
+* preview version of ivy
+* web worker
+* improved lazy loading
+* improved ngUpgrade
+* 
+
+### Angular 9
+* 28 May 2019
+* 
+
+### Angular 10
+
 
 
 ## Tips
